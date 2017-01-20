@@ -14,7 +14,7 @@ Tämä on harjoitustyön etusivu
 
 * Github: joolsa2017, Slack: k5695
 * Versionumero 0.1
-* [Linkki vaatimusmäärittelyyn]()
+* [Linkki vaatimusmäärittelyyn](vaatimusmaarittely)
 
 
 
